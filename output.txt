@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India ka Pehla Hinglish AI Tutor for Class 10 🚀</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-blue: #2563eb;
+            --secondary-orange: #ea580c;
+            --light-blue: #dbeafe;
+            --light-orange: #ffedd5;
+            --dark-blue: #1d4ed8;
+            --dark-orange: #c2410c;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .logo span {
+            color: var(--secondary-orange);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--light-blue) 0%, var(--light-orange) 100%);
+            padding: 80px 0;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--dark-blue);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #334155;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-orange);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+        }
+
+        .btn:hover {
+            background-color: var(--dark-orange);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(234, 88, 12, 0.4);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #64748b;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Problem Section */
+        .problems {
+            background-color: white;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .problem-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .problem-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--secondary-orange);
+        }
+
+        .problem-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark-blue);
+        }
+
+        /* Solution Section */
+        .solution {
+            background-color: #f1f5f9;
+        }
+
+        .solution-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .solution-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .solution-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .solution-image img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .features-list li {
+            padding: 15px 0;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+        }
+
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+
+        .features-list i {
+            color: #10b981;
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: white;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--light-blue);
+            border-radius: 15px;
+            padding: 30px;
+            position: relative;
+            border-left: 5px solid var(--primary-blue);
+        }
+
+        .testimonial-card::before {
+            content: """;
+            font-size: 5rem;
+            position: absolute;
+            top: -20px;
+            left: 10px;
+            color: var(--light-blue);
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--dark-blue);
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+            padding: 60px 30px;
+            margin: 50px 0;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta .btn {
+            background-color: white;
+            color: var(--primary-blue);
+        }
+
+        .cta .btn:hover {
+            background-color: var(--light-blue);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            transform: translateY(-3px);
+            color: var(--secondary-orange);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .solution-content {
+                flex-direction: column;
+            }
+
+            .cta {
+                padding: 40px 20px;
+            }
+
+            .cta h2 {
+                font-size: 2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Synap<span>X</span> AI Tutor</div>
+                <a href="#cta" class="btn">Start Free</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>India ka Pehla Hinglish AI Tutor for Class 10 🚀</h1>
+            <p>Notes + Quizzes + Doubt Clear in Hinglish – Coaching ki zarurat hi nahi!</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSepZxZ5T38W_KI6nLjpc5N2lJNZJDh3TKm7YC7jdL2SC7APUA/viewform?usp=sharing&ouid=103171075895003854063" class="btn" target="_blank">Start Learning Free</a>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problems">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Students Fail in Class 10?</h2>
+                <p>Samajhne me dikkat ho rahi hai? Hum samajhte hain problems</p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>English Notes are Too Hard</h3>
+                    <p>Complex vocabulary aur grammar samajhna mushkil hota hai</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-book-dead"></i>
+                    </div>
+                    <h3>Hindi Material Feels Boring</h3>
+                    <p>Purane style ki books padhne me interest nahi aata</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>No Instant Doubt Support</h3>
+                    <p>Doubt clear karne ke liye teacher ka intezaar karna padta hai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Your AI Tutor 🤖</h2>
+                <p>Padhai ko banao asaan aur interesting</p>
+            </div>
+            <div class="solution-content">
+                <div class="solution-text">
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Hinglish Notes – simple + easy to understand</li>
+                        <li><i class="fas fa-check-circle"></i> Smart Quizzes for practice with instant feedback</li>
+                        <li><i class="fas fa-check-circle"></i> Instant doubt solver - 24/7 available</li>
+                        <li><i class="fas fa-check-circle"></i> Available 24/7 on your phone</li>
+                        <li><i class="fas fa-check-circle"></i> Personalized learning path</li>
+                    </ul>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSepZxZ5T38W_KI6nLjpc5N2lJNZJDh3TKm7YC7jdL2SC7APUA/viewform?usp=sharing&ouid=103171075895003854063" class="btn" target="_blank">Try Free Demo</a>
+                </div>
+                <div class="solution-image">
+                    <img src="https://placehold.co/500x400/2563eb/ffffff?text=AI+Tutor+Demo" alt="AI Tutor Demo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Students Already Love It ❤️</h2>
+                <p>Kya keh rahe hain hamare students</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Ab padhai easy lagti hai! Concepts clear ho rahe hain without any confusion.</p>
+                    <p class="testimonial-author">– Riya (Class 10)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Samajh me sab kuch aa jata hai Hinglish me. Maths aur Science ab interesting lagne laga hai!</p>
+                    <p class="testimonial-author">– Aman (Class 10)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Doubts instantly clear ho jaate hain. No more waiting for teachers to explain.</p>
+                    <p class="testimonial-author">– Priya (Class 10)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta">
+        <div class="container">
+            <div class="cta">
+                <h2>Start Free Today</h2>
+                <p>150+ students are already learning. Don't miss out!</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSepZxZ5T38W_KI6nLjpc5N2lJNZJDh3TKm7YC7jdL2SC7APUA/viewform?usp=sharing&ouid=103171075895003854063" class="btn" target="_blank">Join Free on Telegram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Privacy</a>
+                </div>
+                <div class="social-icons">
+                    <a href="t.me/l_suthar_7" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 SynapX AI Tutor – All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
